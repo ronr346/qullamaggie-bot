@@ -1,0 +1,17 @@
+{
+  "_comment_1": "QullamaggiBot client configuration. Rename this file to 'client_config.json' before use.",
+  "_comment_2": "Replace YOUR_API_KEY_HERE with the API key you received from the QMB administrator.",
+
+  "api_key": "YOUR_API_KEY_HERE",
+
+  "server_url": "https://agentic-trading-bot-production.up.railway.app",
+
+  "_comment_ib": "ib_port: 7497 = Paper Trading | 7496 = Live (real money)",
+  "ib_host": "127.0.0.1",
+  "ib_port": 7497,
+  "ib_client_id": 10,
+
+  "_comment_trading": "max_positions: how many open trades at once (1-20). risk_pct: % of account per trade (0.005-0.03 = 0.5%-3%).",
+  "max_positions": 3,
+  "risk_pct": 0.01
+}

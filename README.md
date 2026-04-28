@@ -14,23 +14,17 @@ Connects to Interactive Brokers (TWS / Gateway) and executes Episodic Pivots and
 שמור את הקובץ ב-`Desktop\QMB`
 
 ### שלב 3 — קובץ ההגדרות
-באותה תיקייה צור קובץ בשם `client_config.json` עם התוכן:
 
-```json
-{
-  "api_key": "YOUR_API_KEY_HERE",
-  "server_url": "https://agentic-trading-bot-production.up.railway.app",
-  "ib_host": "127.0.0.1",
-  "ib_port": 7497,
-  "ib_client_id": 10,
-  "max_positions": 3,
-  "risk_pct": 0.01
-}
-```
+[⬇️ הורד את **client_config.example.json**](https://raw.githubusercontent.com/ronr346/qullamaggie-bot/main/client_config.example.json)
 
-החלף `YOUR_API_KEY_HERE` ב-API key שקיבלת מהמנהל.
+1. שמור את הקובץ באותה תיקייה של ה-EXE
+2. שנה את שמו ל-`client_config.json` (בלי `.example`)
+3. פתח אותו ב-Notepad וערוך:
+   - החלף `YOUR_API_KEY_HERE` ב-API key שקיבלת מהמנהל
+4. שמור וסגור
 
 > 💡 `ib_port: 7497` = Paper Trading | `7496` = Live (כסף אמיתי)
+> 💡 ניתן להסיר את שורות `_comment_*` או להשאיר אותן — הבוט מתעלם מהן.
 
 ### שלב 4 — Interactive Brokers
 1. הורד והתקן [IB TWS](https://www.interactivebrokers.com/en/trading/tws.php)
@@ -60,7 +54,11 @@ chmod +x ~/Downloads/QullamaggiBot-v3-Mac
 mkdir -p ~/QMB && cd ~/QMB
 mv ~/Downloads/QullamaggiBot-v3-Mac ./QullamaggiBot
 
-# צור client_config.json (אותו תוכן כמו ב-Windows)
+# הורד את ה-config template
+curl -O https://raw.githubusercontent.com/ronr346/qullamaggie-bot/main/client_config.example.json
+mv client_config.example.json client_config.json
+
+# ערוך — החלף YOUR_API_KEY_HERE ב-API key שלך
 nano client_config.json
 
 # הרץ
